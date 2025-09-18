@@ -10,6 +10,7 @@ const Header = () => {
                 <li><Link to="/sport">ספורט</Link></li>
                 <li><Link to="/economy">כלכלה</Link></li>
                 <li><Link to="/opinions">דעות</Link></li>
+                <li><Link to="/game">משחק</Link></li>
             </ul>
         </nav>
     );
