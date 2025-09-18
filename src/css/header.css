@@ -1,0 +1,29 @@
+.site-header {
+  background-color: #f8f9fa; /* צבע אפור בהיר */
+  border-bottom: 1px solid #ddd; 
+  padding: 10px 20px;
+}
+
+.site-header ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;           /* תפריט בשורה אחת */
+  justify-content: center; /* מרכז את הפריטים */
+  gap: 20px;               /* רווח בין פריטים */
+}
+
+.site-header li {
+  display: inline;
+}
+
+.site-header a {
+  text-decoration: none;
+  color: #333;             /* טקסט כהה */
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.site-header a:hover {
+  color: #007bff;          /* כחול בלחיצה */
+}

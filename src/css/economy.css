@@ -1,0 +1,18 @@
+.economy-page {
+  padding: 20px;
+  background: #f4f4f4;
+  min-height: 100vh;
+  direction: rtl;
+}
+
+.economy-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #222;
+}
+
+.economy-list {
+  max-width: 900px;
+  margin: 0 auto;
+}

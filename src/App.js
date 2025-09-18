@@ -1,23 +1,29 @@
-import logo from './logo.svg';
 import './App.css';
+import Header from './components/header';
+import Side from './components/side';
+import { BrowserRouter, Routes, Route } from "react-router-dom";
+
+// דפים
+import Home from './components/home';
+import News from './components/news';
+import Sport from './components/sport'
+import Economy from './components/economy';
+import Opinions from './components/opinions';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+        <Header />
+        <div className="layout">
+          <Side />
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/news" element={<News />} />
+            <Route path="/sport" element={<Sport/>}/>
+            <Route path="/economy" element={<Economy/>}/>
+            <Route path="/opinions" element={<Opinions/>}/>
+          </Routes>
+        </div>
     </div>
   );
 }

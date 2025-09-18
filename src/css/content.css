@@ -1,0 +1,35 @@
+.article-card {
+  display: flex;
+  align-items: center;      
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 15px;
+  padding-bottom: 15px;
+  direction: rtl;
+}
+
+.article-card img {
+  width: 150px;
+  height: 100px;
+  object-fit: cover;
+  margin-left: 20px;         
+  border-radius: 4px;
+}
+
+.article-info {
+  flex: 1;
+  padding-right: 10px;      
+}
+
+.article-info h2 {
+  margin: 0 0 8px 0;
+  font-size: 18px;
+  color: #333;
+  text-align: right;
+}
+
+.article-info p {
+  margin: 0;
+  font-size: 14px;
+  color: #555;
+  text-align: right;
+}
